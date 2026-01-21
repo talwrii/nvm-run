@@ -1,7 +1,7 @@
 # nvm-run
 Just *run* a particular version of node using nvm. Handles all the scripting stuff.
 
-AI-generated code
+AI-generated code.
 
 ## Installation
 ```
